@@ -23,10 +23,10 @@
   "license": "Apache 2.0",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/daguix/cordova-plugin-caribe-laser-barcode-scanner.git"
+    "url": "git+https://github.com/brontavel/cordova-plugin-caribe-laser-barcode-scanner.git"
   },
   "bugs": {
-    "url": "https://github.com/daguix/cordova-plugin-caribe-laser-barcode-scanner/issues"
+    "url": "https://github.com/brontavel/cordova-plugin-caribe-laser-barcode-scanner/issues"
   },
-  "homepage": "https://github.com/daguix/cordova-plugin-caribe-laser-barcode-scanner#readme"
+  "homepage": "https://github.com/brontavel/cordova-plugin-caribe-laser-barcode-scanner#readme"
 }
